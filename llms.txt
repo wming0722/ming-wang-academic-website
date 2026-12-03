@@ -1,0 +1,19 @@
+# Ming Wang
+
+> Academic website of Ming Wang, a master’s student in Territorial Spatial Planning at the School of Urban Planning and Design, Peking University.
+
+Research areas include maritime transport networks, infrastructure resilience, geospatial modeling, and computational sensing. Ming Wang received a B.Eng. in Remote Sensing Science and Technology from Wuhan University.
+
+## Main pages
+
+- [Academic homepage](https://wming0722.github.io/ming-wang-academic-website/)
+- [Research interests](https://wming0722.github.io/ming-wang-academic-website/research.html)
+- [Publications and BibTeX](https://wming0722.github.io/ming-wang-academic-website/publications.html)
+- [Research projects and individual contributions](https://wming0722.github.io/ming-wang-academic-website/projects.html)
+- [Curriculum vitae](https://wming0722.github.io/ming-wang-academic-website/cv.html)
+- [Contact](https://wming0722.github.io/ming-wang-academic-website/contact.html)
+
+## Selected publications
+
+- [Effects of the strait of Hormuz disruption on the global crude oil shipping network](https://doi.org/10.1016/j.ocecoaman.2026.108400): Ming Wang (first author), Tianyu Ma, and Pengjun Zhao. Ocean & Coastal Management, volume 283, article 108400. Available online in 2026; January 2027 issue.
+- [The Red Sea crisis exacerbates air pollution and environmental hazards in African port cities](https://doi.org/10.1016/j.ocecoaman.2026.108300): Pengjun Zhao, Weiya Kong, Tingting Kang, Yang Chi, and Ming Wang (co-author). Ocean & Coastal Management, volume 280, article 108300. September 2026.

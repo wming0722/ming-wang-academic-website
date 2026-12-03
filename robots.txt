@@ -1,2 +1,10 @@
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
 User-agent: *
 Allow: /
+
+Sitemap: https://wming0722.github.io/ming-wang-academic-website/sitemap.xml
