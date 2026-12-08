@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 410" role="img" aria-labelledby="title desc">
+<title id="title">EasySense project architecture</title><desc id="desc">The backend combines a database, a server and model library, and an interaction interface. Data are exchanged with the web frontend, which exposes user login, task management and selection, results display, and imagery download.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#315770"/></marker></defs>
+<rect width="100%" height="100%" fill="#fbfaf7"/>
+<rect x="20" y="30" width="253" height="317" rx="5" fill="#f4f6f2" stroke="#779195"/>
+<text x="146" y="59" text-anchor="middle" fill="#153d54" font-family="system-ui,sans-serif" font-size="20">Backend</text>
+<rect x="44" y="78" width="205" height="51" rx="5" fill="#edf1ed" stroke="#779195"/><text x="146.5" y="103.5" text-anchor="middle" dominant-baseline="middle" fill="#153d54" font-family="system-ui,sans-serif" font-size="20"><tspan x="146.5" dy="0">Database</tspan></text>
+<rect x="44" y="148" width="205" height="76" rx="5" fill="#edf1ed" stroke="#779195"/><text x="146.5" y="175" text-anchor="middle" dominant-baseline="middle" fill="#153d54" font-family="system-ui,sans-serif" font-size="20"><tspan x="146.5" dy="0">Server and</tspan><tspan x="146.5" dy="22">model library</tspan></text>
+<rect x="44" y="244" width="205" height="65" rx="5" fill="#edf1ed" stroke="#779195"/><text x="146.5" y="265.5" text-anchor="middle" dominant-baseline="middle" fill="#153d54" font-family="system-ui,sans-serif" font-size="20"><tspan x="146.5" dy="0">Interaction</tspan><tspan x="146.5" dy="22">interface</tspan></text>
+<rect x="340" y="158" width="140" height="65" rx="5" fill="#edf1ed" stroke="#779195"/><text x="410" y="190.5" text-anchor="middle" dominant-baseline="middle" fill="#153d54" font-family="system-ui,sans-serif" font-size="20"><tspan x="410" dy="0">Web frontend</tspan></text>
+<path d="M273 188H339" fill="none" stroke="#315770" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<rect x="570" y="24" width="186" height="51" rx="5" fill="#edf1ed" stroke="#779195"/><text x="663" y="49.5" text-anchor="middle" dominant-baseline="middle" fill="#153d54" font-family="system-ui,sans-serif" font-size="20"><tspan x="663" dy="0">User login</tspan></text>
+<rect x="570" y="96" width="186" height="51" rx="5" fill="#edf1ed" stroke="#779195"/><text x="663" y="121.5" text-anchor="middle" dominant-baseline="middle" fill="#153d54" font-family="system-ui,sans-serif" font-size="20"><tspan x="663" dy="0">Task management</tspan></text>
+<rect x="570" y="165" width="186" height="51" rx="5" fill="#edf1ed" stroke="#779195"/><text x="663" y="190.5" text-anchor="middle" dominant-baseline="middle" fill="#153d54" font-family="system-ui,sans-serif" font-size="20"><tspan x="663" dy="0">Task selection</tspan></text>
+<rect x="570" y="237" width="186" height="51" rx="5" fill="#edf1ed" stroke="#779195"/><text x="663" y="262.5" text-anchor="middle" dominant-baseline="middle" fill="#153d54" font-family="system-ui,sans-serif" font-size="20"><tspan x="663" dy="0">Results display</tspan></text>
+<rect x="570" y="309" width="186" height="51" rx="5" fill="#edf1ed" stroke="#779195"/><text x="663" y="334.5" text-anchor="middle" dominant-baseline="middle" fill="#153d54" font-family="system-ui,sans-serif" font-size="20"><tspan x="663" dy="0">Imagery download</tspan></text>
+<path d="M480 167C525 167 527 50 569 50" fill="none" stroke="#315770" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M480 177C522 177 527 121 569 121" fill="none" stroke="#315770" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M480 190H569" fill="none" stroke="#315770" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M480 202C522 202 527 262 569 262" fill="none" stroke="#315770" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M480 214C525 214 527 334 569 334" fill="none" stroke="#315770" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="307" y="145" text-anchor="middle" fill="#153d54" font-family="system-ui,sans-serif" font-size="14">Data</text><text x="307" y="162" text-anchor="middle" fill="#153d54" font-family="system-ui,sans-serif" font-size="14">exchange</text>
+</svg>

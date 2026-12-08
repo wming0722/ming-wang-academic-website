@@ -17,3 +17,10 @@ Research areas include maritime transport networks, infrastructure resilience, g
 
 - [Effects of the strait of Hormuz disruption on the global crude oil shipping network](https://doi.org/10.1016/j.ocecoaman.2026.108400): Ming Wang (first author), Tianyu Ma, and Pengjun Zhao. Ocean & Coastal Management, volume 283, article 108400. Available online in 2026; January 2027 issue.
 - [The Red Sea crisis exacerbates air pollution and environmental hazards in African port cities](https://doi.org/10.1016/j.ocecoaman.2026.108300): Pengjun Zhao, Weiya Kong, Tingting Kang, Yang Chi, and Ming Wang (co-author). Ocean & Coastal Management, volume 280, article 108300. September 2026.
+
+## Undergraduate project examples
+
+- [Aircraft Sensing Using BeiDou Forward-Scatter Signals](https://wming0722.github.io/ming-wang-academic-website/projects/beidou-thesis.html): Undergraduate thesis on aircraft observation using navigation-satellite signals.
+- [LiDAR Instrument Modeling and 3D Spatial Measurement](https://wming0722.github.io/ming-wang-academic-website/projects/lidar-instrument.html): CAD models, instrument assembly, and field point-cloud visualization.
+- [EasySense: Intelligent Remote Sensing Interpretation Platform](https://wming0722.github.io/ming-wang-academic-website/projects/easysense.html): Web interface and team architecture for remote sensing interpretation.
+- [UAV Remote Sensing and Digital Photogrammetry](https://wming0722.github.io/ming-wang-academic-website/projects/photogrammetry-practice.html): A UAV orthophoto and a three-dimensional digital elevation model.
